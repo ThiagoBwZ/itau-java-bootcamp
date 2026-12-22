@@ -34,4 +34,12 @@ Repositório destinado ao acompanhamento prático, documentação de estudos e d
 - **Cultura de Engenharia & Protagonismo:** Alinhamento a metodologias ágeis em squads multidisciplinares e resolução de problemas reais de negócio.
 
 ---
-*Status: Em andamento (Previsão de conclusão: Novembro/2026)*
+
+## ☕ Módulo 5: Introdução ao Java e seu Ambiente de Desenvolvimento
+- **Arquitetura da Plataforma Java:** Distinção prática entre **JDK** (kit de desenvolvimento com compilador `javac`), **JRE** (ambiente de execução) e **JVM** (máquina virtual responsável pela portabilidade *Write Once, Run Anywhere* via bytecode).
+- **Gestão de Versões no Linux:** Configuração do ambiente local no Zorin OS utilizando **OpenJDK 21 LTS** e **SDKMAN!** para alternância limpa entre versões de JDK e ferramentas do ecossistema.
+- **Gerenciadores de Build:** Papel do **Apache Maven** (`pom.xml`, ciclo de build e gerenciamento automático de dependências) e visão geral do **Gradle**.
+- **IDEs e Fluxo de Execução:** Comparação entre VS Code, IntelliJ IDEA e Eclipse, estrutura de entrada `public static void main(String[] args)` e compilação/execução do primeiro programa Java.
+
+---
+*Status: Em andamento (Previsão de conclusão: Janeiro/2027)*

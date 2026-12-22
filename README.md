@@ -42,4 +42,13 @@ Repositório destinado ao acompanhamento prático, documentação de estudos e d
 - **IDEs e Fluxo de Execução:** Comparação entre VS Code, IntelliJ IDEA e Eclipse, estrutura de entrada `public static void main(String[] args)` e compilação/execução do primeiro programa Java.
 
 ---
+
+## 🧩 Módulo 6: Fundamentos da Sintaxe da Linguagem Java
+- **Padrões de Desenvolvimento & Keywords:** Convenções de nomenclatura (`PascalCase` para classes, `camelCase` para variáveis/métodos, `UPPER_SNAKE_CASE` para constantes), palavras reservadas da linguagem e inferência de tipo local com `var`.
+- **Tipos Primitivos vs. Referência:** Domínio dos 8 tipos primitivos (`byte`, `short`, `int`, `long`, `float`, `double`, `char`, `boolean`) e diferença em relação a tipos de referência como `String`, além de entrada de dados via `Scanner` e datas com `OffsetDateTime`.
+- **Operadores de Atribuição, Lógicos e Aritméticos:** Avaliações booleanas (`==`, `!=`, `&&`, `||`, `!`) com curto-circuito, operações matemáticas (`+`, `-`, `*`, `/`, `%`), precedência, incremento/decremento (`++`/`--`) e formatação de saída (`System.out.printf`).
+- **Operadores Bitwise (Bit-a-Bit):** Visão conceitual de representação binária e manipulação em nível de bit (`&`, `|`, `^`, `~`, `<<`, `>>`, `>>>`).
+- **Exercícios Práticos:** Cálculo de idade a partir do ano atual (`OffsetDateTime.now().getYear()`), cálculo de área de quadrado e retângulo e diferença de idade entre duas pessoas.
+
+---
 *Status: Em andamento (Previsão de conclusão: Janeiro/2027)*

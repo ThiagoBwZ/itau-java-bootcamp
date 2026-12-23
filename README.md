@@ -60,4 +60,11 @@ Repositório destinado ao acompanhamento prático, documentação de estudos e d
   2. `ValidacaoCodigoBancario.java`: validação exata de código de agência bancária informado pelo operador vs. código esperado pelo sistema com saída condicional (`ACESSO LIBERADO` / `ACESSO NEGADO`).
 
 ---
+
+## 🧱 Módulo 8: POO — Abstração, Classes, Encapsulamento e Records
+- **Abstração, Classes e Objetos:** Separação entre molde (`class`) e instância (`new`), modelando apenas atributos e comportamentos essenciais ao domínio do problema.
+- **Encapsulamento e Proteção de Estado:** Uso de `private` para proteger atributos, controle de acesso por construtores e métodos com validação de regras de negócio, uso de `this` e membros `static` pertencentes à classe.
+- **Java Moderno com `record`:** Definição concisa de classes de dados imutáveis (amplamente usadas como DTOs em APIs Spring Boot), com geração automática de construtor, acessores sem prefixo `get`, `equals()`, `hashCode()`, `toString()` e construtores compactos para validação.
+
+---
 *Status: Em andamento (Previsão de conclusão: Janeiro/2027)*

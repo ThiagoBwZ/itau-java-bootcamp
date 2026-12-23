@@ -51,4 +51,13 @@ Repositório destinado ao acompanhamento prático, documentação de estudos e d
 - **Exercícios Práticos:** Cálculo de idade a partir do ano atual (`OffsetDateTime.now().getYear()`), cálculo de área de quadrado e retângulo e diferença de idade entre duas pessoas.
 
 ---
+
+## 🔀 Módulo 7: Estruturas de Controle & Desafios no Setor Bancário
+- **Estruturas Condicionais:** Fluxo de decisão com `if / else if / else`, operador ternário (`condicao ? a : b`) e `switch / case` (incluindo *switch expressions* com `->` do Java moderno).
+- **Estruturas de Repetição:** Iteração controlada com `for`, `while` e `do-while`.
+- **Desafios de Código Entregues ([desafios/01-fundamentos-bancarios/](desafios/01-fundamentos-bancarios/)):**
+  1. `ValidacaoOperacaoBancaria.java`: leitura via `Scanner`, comparação exata (*case-sensitive*) de strings com `.equals()` para validar `DEPOSITO`, `SAQUE` e `TRANSFERENCIA` evitando `NullPointerException`.
+  2. `ValidacaoCodigoBancario.java`: validação exata de código de agência bancária informado pelo operador vs. código esperado pelo sistema com saída condicional (`ACESSO LIBERADO` / `ACESSO NEGADO`).
+
+---
 *Status: Em andamento (Previsão de conclusão: Janeiro/2027)*

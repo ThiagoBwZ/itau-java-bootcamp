@@ -67,4 +67,19 @@ Repositório destinado ao acompanhamento prático, documentação de estudos e d
 - **Java Moderno com `record`:** Definição concisa de classes de dados imutáveis (amplamente usadas como DTOs em APIs Spring Boot), com geração automática de construtor, acessores sem prefixo `get`, `equals()`, `hashCode()`, `toString()` e construtores compactos para validação.
 
 ---
+
+## 🧬 Módulo 9: Herança e Polimorfismo em Java
+- **Herança Simples (`extends`) & Construtores (`super`):** Reaproveitamento de estado e comportamento com herança única de classes; obrigatoriedade de invocar `super(...)` na primeira linha da subclasse quando a superclasse exige parâmetros no construtor.
+- **Modificadores de Visibilidade:** Diferença prática entre `private` (restrito à própria classe), `protected` (visível às subclasses e pacote) e `public`.
+- **Polimorfismo (`@Override` vs. Sobrecarga):** Sobrescrita de métodos para especializar comportamento em tempo de execução (ex.: `Conta c = new ContaCorrente(); c.sacar(100);`) versus sobrecarga (*overload*) com assinaturas distintas na mesma classe.
+- **Classes `abstract`, `final`, `sealed` e `instanceof`:** Controle rigoroso de hierarquias com `abstract` (não instanciável diretamente), `sealed ... permits ...` do Java moderno e *pattern matching* com `instanceof`.
+
+---
+
+## ⚡ Módulo 10: Dominando Interfaces e Lambda em Java
+- **Contratos com `interface` e `implements`:** Desacoplamento de implementações (uma classe herda de apenas 1 classe via `extends`, mas pode implementar múltiplas interfaces via `implements A, B`), com atributos implicitamente `public static final`.
+- **Keywords em Interfaces Modernas:** Uso de métodos `default` (comportamento padrão sem quebrar implementações existentes), `static` (utilitários na própria interface) e `private` (reuso interno).
+- **Interfaces Funcionais (`@FunctionalInterface`) & Lambdas (`->`):** Regra estrutural de exatamente **1 método abstrato** (permitindo métodos `default`/`static` extras) e uso das 4 interfaces funcionais essenciais de `java.util.function`: `Predicate<T>` (`boolean`), `Consumer<T>` (`void`), `Function<T, R>` (transformação) e `Supplier<T>` (fornecimento).
+
+---
 *Status: Em andamento (Previsão de conclusão: Janeiro/2027)*
